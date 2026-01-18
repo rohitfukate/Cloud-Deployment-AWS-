@@ -1,0 +1,16 @@
+## ☁️ Cloud Deployment (AWS)
+
+The backend of this application is deployed on **Amazon Web Services (AWS)**.
+
+### Infrastructure
+- **Compute:** AWS EC2 (Ubuntu)
+- **Web Server:** Nginx
+- **App Server:** Gunicorn
+- **Database:** AWS RDS (PostgreSQL)
+- **Frontend Hosting:** Vercel
+
+### Architecture Flow
+User → Vercel (Next.js) → AWS EC2 (Django REST API) → AWS RDS
+
+This setup mirrors a real-world production deployment and ensures scalability,
+security, and reliability.
